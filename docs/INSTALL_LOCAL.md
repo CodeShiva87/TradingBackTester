@@ -22,7 +22,7 @@ This guide shows how to install and run **TradingBackTester** locally in your br
    ```
 2. Clone the repository and enter the folder:
    ```bash
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone https://github.com/CodeShiva87/TradingBackTester.git
    cd TradingBackTester
    ```
 3. Install dependencies and launch the browser UI:
@@ -40,7 +40,7 @@ This guide shows how to install and run **TradingBackTester** locally in your br
    *(Restart PowerShell after installing `uv` so it is on your `PATH`.)*
 2. Clone the repository and enter the folder:
    ```powershell
-   git clone <YOUR_GITHUB_REPO_URL>
+   git clone https://github.com/CodeShiva87/TradingBackTester.git
    cd TradingBackTester
    ```
 3. Install dependencies and launch the browser UI:
@@ -58,7 +58,7 @@ If you prefer not to install `uv`, you can use Python's built-in `venv`:
 
 ### macOS
 ```bash
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/CodeShiva87/TradingBackTester.git
 cd TradingBackTester
 python3 -m venv .venv
 source .venv/bin/activate
@@ -68,7 +68,7 @@ streamlit run app.py
 
 ### Windows (PowerShell)
 ```powershell
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/CodeShiva87/TradingBackTester.git
 cd TradingBackTester
 python -m venv .venv
 .venv\Scripts\Activate.ps1
